@@ -1,91 +1,77 @@
 # ☄️ GRAVITY-BUDDY
-## YOUR AI COMPANION. YOUR IDEAS. YOUR UNIVERSE.
 
-**GRAVITY-BUDDY — Intelligence That Moves With You.**
+### Your AI companion. Your ideas. Your universe.
 
-Welcome to GRAVITY-BUDDY, an AI-powered desktop companion created to make the world of artificial intelligence feel more accessible, useful, and exciting.
+**GRAVITY-BUDDY** is a Windows desktop AI companion from the GRAVITY ecosystem, created by **Nihaal Menon**. It is designed to make it easier to explore questions, understand topics, brainstorm ideas, write, and organise your next steps.
 
-Developed under the GRAVITY vision by **Nihaal Menon**, GRAVITY-BUDDY represents a new way to interact with intelligent technology on Windows. It is designed around one simple belief: technology should not limit your imagination — it should help you bring it to life.
+**Ask more. Discover more. Imagine everything.**
 
-GRAVITY-BUDDY is more than a name on your desktop. It is your companion for curiosity, creativity, exploration, learning, and productivity. Whether you are looking for answers, exploring a fascinating new topic, developing an idea, writing something important, or simply trying to understand something better, GRAVITY-BUDDY is designed to help you move forward.
+[![Windows](https://img.shields.io/badge/Platform-Windows-2563eb?logo=windows&logoColor=white)](#platform)
+[![Project status](https://img.shields.io/badge/Project-in%20development-7c3aed)](#project-status)
 
-### 🌌 A COMPANION FOR EVERY CURIOSITY
+## 🚀 Download GRAVITY-BUDDY
 
-Every great idea starts with a question.
+Get the Windows installer from the official GRAVITY download page:
 
-GRAVITY-BUDDY is designed to make asking questions, exploring possibilities, and discovering information feel natural. From everyday doubts to complex topics, it aims to help you understand information, explore different perspectives, and turn curiosity into knowledge.
+**[Download GRAVITY-BUDDY for Windows](https://gravity-windows.vercel.app/)**
 
-You do not need to have everything figured out before you begin. Start with a question, an unfinished thought, or an idea that has been waiting to become something bigger.
+> Only install software from a source you trust. Review Windows security prompts carefully. Check the installer and its requirements before running it.
 
-### 🧠 INTELLIGENCE FOR LEARNING AND DISCOVERY
+## 🌌 What is GRAVITY-BUDDY?
 
-Learning should be an adventure, not a limitation.
+GRAVITY-BUDDY is a desktop-focused AI companion concept built around curiosity, learning, creativity, and productivity. It aims to give people a friendly place to start when they have a question, an unfinished idea, or a task they want to think through.
 
-GRAVITY-BUDDY is designed to support students, curious minds, creators, and lifelong learners as they explore new subjects. It can help explain concepts, simplify difficult ideas, organise information, and make unfamiliar topics easier to approach.
+### ✨ What it's designed to help with
 
-From technology and science to creativity, general knowledge, and everyday questions, its purpose is to make discovering information more approachable.
+- **Ask & discover** — explore questions and find useful starting points.
+- **Learn & understand** — break unfamiliar subjects into clearer explanations.
+- **Imagine & create** — brainstorm ideas and explore creative directions.
+- **Write & express** — organise thoughts and develop drafts.
+- **Plan & organise** — break bigger goals into manageable next steps.
 
-### 🚀 TURN IMAGINATION INTO IDEAS
+These describe the product's intended use; availability depends on the version you install.
 
-An idea can become a plan. A plan can become a project. A project can become something extraordinary.
+## 🪟 Platform
 
-GRAVITY-BUDDY is designed to support brainstorming, creative exploration, and the early stages of building something new. Explore concepts, develop possibilities, organise your thoughts, and find new directions for your projects.
+- Target platform: Windows desktop
+- Download format: Windows EXE installer
+- Distribution: GRAVITY download page
 
-Whether you are imagining a new application, planning a creative project, exploring a business concept, or simply experimenting with possibilities, GRAVITY-BUDDY gives your ideas a place to begin.
+## 🗺️ Project status
 
-### ✍️ YOUR SPACE FOR CREATIVITY
+This public repository currently contains the project README and a download landing-page HTML file. It is **not currently the complete application source code**. The application itself is distributed separately.
 
-Words have the power to communicate ideas, express thoughts, and bring imagination to life.
+The project is evolving. If you find an issue with the download page or have a clear suggestion, please open a GitHub Issue with steps to reproduce or an explanation of the idea.
 
-GRAVITY-BUDDY is designed to assist with writing and content creation, from developing outlines and improving drafts to brainstorming titles, organising information, and shaping messages.
+- [Report a bug](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
+- [Request an improvement](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
 
-Your creativity stays at the centre. GRAVITY-BUDDY is there to help you explore, refine, and communicate your thoughts.
+## 🤝 Help the project grow
 
-### ⚡ PRODUCTIVITY WITHOUT THE COMPLEXITY
+If GRAVITY-BUDDY interests you:
 
-Technology should make everyday tasks feel easier to approach.
+1. Try the download page and share constructive feedback.
+2. Star this repository if you want to follow its development.
+3. Share the project with someone who may find it useful.
+4. Open an issue with a specific bug report or thoughtful suggestion.
 
-GRAVITY-BUDDY is intended to be a helpful desktop companion for exploring information, organising ideas, planning activities, and approaching everyday challenges. Its Windows-focused experience brings the GRAVITY-BUDDY concept to your desktop, making AI assistance part of a more familiar computing environment.
+Please don't create duplicate issues or post spam. Genuine feedback helps more than empty promotion.
 
-### 💎 DESIGNED WITH THE GRAVITY VISION
+## 💎 Part of the GRAVITY ecosystem
 
-GRAVITY-BUDDY belongs to the wider GRAVITY ecosystem — a vision centred on building intelligent, creative, and accessible digital experiences.
+GRAVITY-BUDDY is part of the wider **GRAVITY** vision: building accessible digital experiences around AI, software, learning, creativity, and productivity.
 
-The GRAVITY universe explores the possibilities of AI, software, productivity, operating systems, digital experiences, and technology built around human imagination.
+- **GRAVITY official website:** https://gravity-nihaal.ai.studio/
+- **GRAVITY AI:** https://gravity-ai-ask-anything.lovable.app/
+- **GRAVITY Windows downloads:** https://gravity-windows.vercel.app/
 
-With its futuristic identity and cosmic design direction, GRAVITY-BUDDY carries the spirit of that ecosystem into a desktop companion.
-
-### 🌠 OUR PHILOSOPHY
-
-We believe intelligence should inspire curiosity.
-
-We believe creativity should have no boundaries.
-
-We believe technology should empower people to explore more, learn more, and imagine more.
-
-And we believe every extraordinary creation begins with one small question:
-
-**WHAT IF?**
-
-GRAVITY-BUDDY is built around that question.
-
-### ☄️ THE GRAVITY-BUDDY PROMISE
-
-A companion for your questions.
-
-A space for your ideas.
-
-A starting point for your imagination.
-
-A new experience within the GRAVITY universe.
-
-**GRAVITY-BUDDY — ASK MORE. DISCOVER MORE. IMAGINE EVERYTHING.**
-
----
-
-**A GRAVITY ECOSYSTEM CREATION**
+## 👤 Creator
 
 Created by **Nihaal Menon**  
 Part of **GRAVITY**
 
 **YOUR IDEAS. YOUR INTELLIGENCE. YOUR UNIVERSE.**
+
+## 📄 License
+
+No open-source license is currently specified. Unless a license is added, do not assume that you have permission to reuse, modify, or redistribute this project's contents.
