@@ -7,7 +7,7 @@
 **Ask more. Discover more. Imagine everything.**
 
 [![Windows](https://img.shields.io/badge/Platform-Windows-2563eb?logo=windows&logoColor=white)](#platform)
-[![Project status](https://img.shields.io/badge/Project-in%20development-7c3aed)](#project-status)
+[![Project status](https://img.shields.io/badge/Project-Completed-16a34a)](#project-status)
 
 ## 🚀 Download GRAVITY-BUDDY
 
@@ -19,7 +19,7 @@ Get the Windows installer from the official GRAVITY download page:
 
 ## 🌌 What is GRAVITY-BUDDY?
 
-GRAVITY-BUDDY is a desktop-focused AI companion concept built around curiosity, learning, creativity, and productivity. It aims to give people a friendly place to start when they have a question, an unfinished idea, or a task they want to think through.
+GRAVITY-BUDDY is a Windows desktop AI companion built around curiosity, learning, creativity, and productivity. It gives people a place to start when they have a question, an unfinished idea, or a task they want to think through.
 
 ### ✨ What it's designed to help with
 
@@ -29,7 +29,7 @@ GRAVITY-BUDDY is a desktop-focused AI companion concept built around curiosity, 
 - **Write & express** — organise thoughts and develop drafts.
 - **Plan & organise** — break bigger goals into manageable next steps.
 
-These describe the product's intended use; availability depends on the version you install.
+These are the product's core use cases. Available features may vary by release.
 
 ## 🪟 Platform
 
@@ -39,9 +39,11 @@ These describe the product's intended use; availability depends on the version y
 
 ## 🗺️ Project status
 
-This public repository currently contains the project README and a download landing-page HTML file. It is **not currently the complete application source code**. The application itself is distributed separately.
+**GRAVITY-BUDDY is complete and available to download.** The Windows application is distributed through the official GRAVITY-BUDDY website.
 
-The project is evolving. If you find an issue with the download page or have a clear suggestion, please open a GitHub Issue with steps to reproduce or an explanation of the idea.
+This public repository contains the project README and download landing-page HTML file; it does not contain the complete application source code. The finished application is distributed separately.
+
+Although the initial project is complete, feedback, bug reports, and future improvements are welcome. If you encounter a problem or have a useful suggestion, open a GitHub Issue with clear details.
 
 - [Report a bug](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
 - [Request an improvement](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
