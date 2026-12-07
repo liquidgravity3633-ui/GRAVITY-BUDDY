@@ -13,7 +13,7 @@
 
 Get the Windows installer from the official GRAVITY download page:
 
-**[Download GRAVITY-BUDDY for Windows](https://gravity-windows.vercel.app/)**
+**[Download GRAVITY-BUDDY for Windows](https://gravity-buddy.edgeone.dev/)**
 
 > Only install software from a source you trust. Review Windows security prompts carefully. Check the installer and its requirements before running it.
 
@@ -63,7 +63,7 @@ GRAVITY-BUDDY is part of the wider **GRAVITY** vision: building accessible digit
 
 - **GRAVITY official website:** https://gravity-nihaal.ai.studio/
 - **GRAVITY AI:** https://gravity-ai-ask-anything.lovable.app/
-- **GRAVITY Windows downloads:** https://gravity-windows.vercel.app/
+- **GRAVITY Windows downloads:** https://gravity-buddy.edgeone.dev/
 
 ## 👤 Creator
 
