@@ -1,79 +1,95 @@
 # ☄️ GRAVITY-BUDDY
 
-### Your AI companion. Your ideas. Your universe.
+<p align="center">
+  <strong>Your AI companion. Your ideas. Your universe.</strong><br>
+  A Windows desktop AI companion from the GRAVITY ecosystem, created by Nihaal Menon.
+</p>
 
-**GRAVITY-BUDDY** is a Windows desktop AI companion from the GRAVITY ecosystem, created by **Nihaal Menon**. It is designed to make it easier to explore questions, understand topics, brainstorm ideas, write, and organise your next steps.
+<p align="center">
+  <a href="https://gravity-buddy.edgeone.dev/"><img src="https://img.shields.io/badge/Download-Windows-2563eb?logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <img src="https://img.shields.io/badge/Project-Completed-16a34a" alt="Project completed">
+  <a href="https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/stargazers"><img src="https://img.shields.io/github/stars/liquidgravity3633-ui/GRAVITY-BUDDY?style=flat&logo=github" alt="GitHub stars"></a>
+  <a href="https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues"><img src="https://img.shields.io/github/issues/liquidgravity3633-ui/GRAVITY-BUDDY" alt="GitHub issues"></a>
+</p>
+
+<p align="center">
+  <a href="https://gravity-buddy.edgeone.dev/"><strong>🌐 Official website & download</strong></a> ·
+  <a href="https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new?template=bug_report.md">Report a bug</a> ·
+  <a href="https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new?template=feature_request.md">Share an idea</a>
+</p>
+
+---
+
+## 🌌 Meet GRAVITY-BUDDY
+
+**GRAVITY-BUDDY** is a Windows desktop AI companion built around curiosity, learning, creativity and productivity. It gives you a place to start when you have a question, an unfinished idea or something you want to work through.
 
 **Ask more. Discover more. Imagine everything.**
 
-[![Windows](https://img.shields.io/badge/Platform-Windows-2563eb?logo=windows&logoColor=white)](#platform)
-[![Project status](https://img.shields.io/badge/Project-Completed-16a34a)](#project-status)
+## ✨ What it's designed to help with
 
-## 🚀 Download GRAVITY-BUDDY
+| Explore | Create | Organise |
+|---|---|---|
+| Ask questions and discover information | Brainstorm ideas and creative directions | Structure thoughts and next steps |
+| Learn about unfamiliar topics | Develop drafts and written content | Break bigger goals into manageable tasks |
+| Understand concepts more clearly | Explore possibilities | Bring clarity to your work |
 
-Get the Windows installer from the official GRAVITY download page:
+Feature availability can vary by application version. See the installed release for the functionality it provides.
 
-**[Download GRAVITY-BUDDY for Windows](https://gravity-buddy.edgeone.dev/)**
+## 🚀 Download
 
-> Only install software from a source you trust. Review Windows security prompts carefully. Check the installer and its requirements before running it.
+The completed Windows application is distributed separately from this repository.
 
-## 🌌 What is GRAVITY-BUDDY?
+<p align="center">
+  <a href="https://gravity-buddy.edgeone.dev/"><strong>⬇️ GET GRAVITY-BUDDY FOR WINDOWS</strong></a>
+</p>
 
-GRAVITY-BUDDY is a Windows desktop AI companion built around curiosity, learning, creativity, and productivity. It gives people a place to start when they have a question, an unfinished idea, or a task they want to think through.
+Visit the official website for the current installer and download information:
 
-### ✨ What it's designed to help with
+**https://gravity-buddy.edgeone.dev/**
 
-- **Ask & discover** — explore questions and find useful starting points.
-- **Learn & understand** — break unfamiliar subjects into clearer explanations.
-- **Imagine & create** — brainstorm ideas and explore creative directions.
-- **Write & express** — organise thoughts and develop drafts.
-- **Plan & organise** — break bigger goals into manageable next steps.
+Only install software from a source you trust. Before running an installer, check that it is the file you intended to download and review any Windows security prompts. Do not bypass security warnings unless you have independently verified the file.
 
-These are the product's core use cases. Available features may vary by release.
+## 🖥️ Platform
 
-## 🪟 Platform
+- **Platform:** Windows desktop
+- **Installer:** EXE
+- **Distribution:** Official GRAVITY-BUDDY download website
+- **Project status:** Completed; feedback and maintenance reports are welcome
 
-- Target platform: Windows desktop
-- Download format: Windows EXE installer
-- Distribution: GRAVITY download page
+System requirements and supported Windows versions are not documented in this repository. Check the official download page or the installer documentation for current compatibility information.
 
-## 🗺️ Project status
+## 📁 About this repository
 
-**GRAVITY-BUDDY is complete and available to download.** The Windows application is distributed through the official GRAVITY-BUDDY website.
+This is the public project and community repository for GRAVITY-BUDDY. It currently contains project information and a standalone HTML download-page file. **It does not contain the full Windows application source code or installer.** The finished application is distributed separately through the official website.
 
-This public repository contains the project README and download landing-page HTML file; it does not contain the complete application source code. The finished application is distributed separately.
+Please don't assume this repository is the application source or that its contents are open source. No software licence has been specified.
 
-Although the initial project is complete, feedback, bug reports, and future improvements are welcome. If you encounter a problem or have a useful suggestion, open a GitHub Issue with clear details.
+## 💬 Feedback and support
 
-- [Report a bug](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
-- [Request an improvement](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new)
+Found a problem or have a thoughtful suggestion? We welcome clear, respectful, actionable feedback.
 
-## 🤝 Help the project grow
+- [🐛 Report a bug](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new?template=bug_report.md)
+- [💡 Request an improvement](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues/new?template=feature_request.md)
+- [Browse existing issues](https://github.com/liquidgravity3633-ui/GRAVITY-BUDDY/issues)
 
-If GRAVITY-BUDDY interests you:
+Before opening an issue, search existing reports to avoid duplicates. Never post passwords, access tokens, private data or other secrets in a public issue. For security concerns, follow [SECURITY.md](SECURITY.md).
 
-1. Try the download page and share constructive feedback.
-2. Star this repository if you want to follow its development.
-3. Share the project with someone who may find it useful.
-4. Open an issue with a specific bug report or thoughtful suggestion.
+## 🌠 Part of the GRAVITY ecosystem
 
-Please don't create duplicate issues or post spam. Genuine feedback helps more than empty promotion.
-
-## 💎 Part of the GRAVITY ecosystem
-
-GRAVITY-BUDDY is part of the wider **GRAVITY** vision: building accessible digital experiences around AI, software, learning, creativity, and productivity.
+GRAVITY-BUDDY is part of the wider GRAVITY vision: building digital experiences around AI, information discovery, learning, creativity and productivity.
 
 - **GRAVITY official website:** https://gravity-nihaal.ai.studio/
 - **GRAVITY AI:** https://gravity-ai-ask-anything.lovable.app/
-- **GRAVITY Windows downloads:** https://gravity-buddy.edgeone.dev/
+- **GRAVITY-BUDDY:** https://gravity-buddy.edgeone.dev/
 
 ## 👤 Creator
 
 Created by **Nihaal Menon**  
 Part of **GRAVITY**
 
-**YOUR IDEAS. YOUR INTELLIGENCE. YOUR UNIVERSE.**
+<p align="center"><strong>YOUR IDEAS. YOUR INTELLIGENCE. YOUR UNIVERSE.</strong></p>
 
-## 📄 License
+---
 
-No open-source license is currently specified. Unless a license is added, do not assume that you have permission to reuse, modify, or redistribute this project's contents.
+<p align="center">☄️ Thank you for checking out GRAVITY-BUDDY. If you find it interesting, consider starring this repository and sharing the official download page with someone who may enjoy it.</p>
